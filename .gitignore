@@ -1,0 +1,43 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.slnx
+
+# Build outputs
+x64/
+Debug/
+Release/
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.obj
+*.log
+*.tlog
+*.idb
+*.ipch
+*.recipe
+*.lastbuildstate
+*.FileListAbsolute.txt
+*.Build.CppClean.log
+
+# CMake
+cmake.db
+CMakeWorkspaceSettings.json
+
+# Model files (large, user-specific)
+models/
+
+# Data files (user data)
+tourism_data.csv
+user.txt
+system.log
+
+# Copilot
+.vs/
+
+# Temp files
+*.tmp
+*.swp
